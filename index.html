@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nadia Jahan Chowdhury — UX Researcher &amp; Designer</title>
+  <title>Nadia Jahan Chowdhury — Service Designer &amp; UX Researcher</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" rel="stylesheet" />
@@ -453,6 +453,49 @@ Object.assign(window, {
 
 const CASE_STUDIES = [
   {
+    id: "control-centre-operating-model",
+    company: "Bell",
+    year: "2026",
+    tags: ["Service Design", "Operating Model", "Facilitation"],
+    title: "Defining the Future of a Field Operations Control Centre",
+    summary: "Dispatchers and resolution agents keep a major Canadian telecom's field technicians moving. The business was heading toward automation, but nobody had defined what the control centre should become. I designed and ran the two-day workshop that did.",
+    problem: "The control centre is where field operations get coordinated. Dispatchers assign jobs to technicians, split across mass market, data and cable. The personal resolution team handles everything around the job: rescheduling coded orders, technician safety check-ins, contractor handling and tickets.\n\nThe business was moving toward more automated dispatch, but there was no shared North Star for the operating model. Which tasks were redundant? Which could a system take over? Which still needed a person, and which role should own them? Without answers, every new tool risked automating the current mess instead of a better way of working.",
+    role: "Embedded UX designer on the strategy and design thinking team. I mapped the current mode of operation, designed the workshop format and aligned it with my manager, then facilitated it in person in Montreal with around 10 control centre leaders and stakeholders.",
+    process: "Before the workshop, I started with how the work actually happens today: the current tasks, handoffs and roles across dispatch and the resolution team, grounded in earlier field research with technicians across the roughly seven systems they rely on.\n\nI split the two days on purpose. Day one was about the destination: defining the North Star and the future operating model, without jumping to solutions. Day two moved into how to get there: solutions and action points on both the process side and the technical side.\n\nThe core exercise sorted every control centre task into three groups. Redundant tasks to remove. Tasks a system could do, with a spec for what the system should do. And tasks that need people, with a decision on which role owns them and where roles could be consolidated.",
+    impact: "The group redefined the control centre roles and landed on a more streamlined operating model. A PM now owns driving the outcome, and the work was recognized by a director and by that PM.\n\nTo keep it from becoming a one-off workshop, I proposed a monthly check-in with the control centre team to track key milestones, as the first step of a larger North Star program made up of smaller initiatives.",
+    placeholder: "Control centre — future operating model",
+    bg: "#dfe6ee"
+  },
+  {
+    id: "networks-thinkathon",
+    company: "Bell",
+    year: "2026",
+    tags: ["Facilitation", "Strategy", "Executive Alignment"],
+    title: "Turning a Cost Gap into a Two-Day Mission",
+    summary: "Network operations had a significant OpEx gap to close. I co-designed a two-day innovation event where around 40 people, in cross-functional teams, each attacked a specific cost bucket. It surfaced roughly $29M in potential savings opportunities.",
+    problem: "The organization had a significant OpEx gap to close. The ideas to close it sat with people spread across many teams, each seeing only their own slice of the cost. The challenge was getting those people into one room, focused on the right cost areas, and producing ideas leadership could compare and act on.",
+    role: "Co-designer and facilitator. I co-designed the full facilitation run-book and the Excel workbook teams used to capture their ideas, aligned the VP sponsors, and presented the concept to the SVP and the director group before the event.",
+    process: "I structured the event around cross-functional \"spaceship\" teams. Each team got a specific cost bucket to attack, so effort was spread across the whole gap instead of piling onto the obvious ideas. A mission-control theme gave a dry topic some energy and a shared language for the two days.\n\nThe repeatable method underneath was silent write, cluster, vote. Everyone writes ideas alone first, the team clusters them, then votes. With around 40 people in the room, it meant every voice got onto the wall before the loudest ones could steer it.\n\nThe workbook gave every team the same structure for capturing ideas, so the output could be compared across cost buckets instead of arriving as 40 people's notes.",
+    impact: "Around 40 cross-functional participants over two days. Roughly $29M in potential OpEx savings opportunities surfaced across the cost buckets. The concept and approach were presented to the SVP and the director group, with VP sponsors aligned behind it.",
+    placeholder: "Networks Thinkathon — spaceship teams",
+    bg: "#e6e0f0"
+  },
+  {
+    id: "gp-experience-centre",
+    company: "Grameenphone",
+    year: "2021",
+    tags: ["Service Design", "Physical Retail", "Research"],
+    title: "Redesigning the Grameenphone Experience Centre",
+    summary: "GP retail stores had 12-minute average wait times, confused customers, and chaotic layouts. The budget was already approved for a physical redesign. Research revealed that was not going to be enough.",
+    problem: "Grameenphone's retail Experience Centres were failing on every dimension that mattered. Average wait times were 12 minutes. Customers could not figure out the token system without agent help. Automated voice queue announcements were inaudible over store noise. The waiting area was disengaging. And high-value walk-in customers — the ones most worth keeping — were the ones most likely to leave.\n\nThe company had already secured budget for a physical redesign. My role was to make sure that money was spent on the right things.",
+    role: "Service Designer. I led contextual inquiry and service mapping across the retail stores, ran ideation sessions with the team, and shaped the design strategy — including the critical decision to address the underlying queuing and retail systems, not just the physical environment.",
+    process: "My team and I spent a week observing customer interactions across three critical zones: the token area, the waiting area, and the service area. We watched, we mapped, we documented every friction point from the customer's point of view.\n\nWhat we found: the physical layout was a symptom, not the disease. The real problems were systemic — a queuing system customers could not navigate independently, service processes that required agents to switch between multiple legacy systems mid-transaction, and no mechanism to keep waiting customers informed or engaged.\n\nWe ran ideation sessions and challenged the original brief. Yes, we redesigned the physical space — interactive displays, self-service kiosks, open desk layouts. But we also pushed for a system-level fix: a new tablet-based retail management app that consolidated all services into one flow, built on the same backend as Cockpit Retail so we were not starting from zero.\n\nThe target: cut average wait time from 12 minutes to 6.",
+    impact: "Service times were cut by 50% — hitting the 6-minute target. 200 new retail stores were rolled out under the revamped model. 65+ legacy systems were decommissioned.\n\nThe redesign proved that physical and digital experience cannot be designed in isolation. The space looked better, but it worked better because the system underneath it was fixed too.",
+    img: "GPC.png",
+    placeholder: "GP Experience Centre — service map + kiosk screens",
+    bg: "#ede0d4"
+  },
+  {
     id: "cockpit-retail",
     company: "Grameenphone",
     year: "2019",
@@ -495,75 +538,12 @@ const CASE_STUDIES = [
     problem: "A major Canadian telecom was replacing its legacy dispatch tool with ServiceNow. The old tool had accumulated significant technical debt, and the business had bigger ambitions: a move toward automated dispatch the old system couldn't support. ServiceNow was the path forward.\n\nDispatchers are the people who make field operations run. When an L1 agent determines a customer needs a technician on site, that request lands with a dispatcher. They triage tickets, matching the right technician to the right job based on location, availability, and skill set — and get someone moving. It's time-pressured, detail-heavy work. The tool they use isn't a nice-to-have. It's the job.",
     role: "UX Researcher on a project already in motion. By the time I was brought in, requirements had been finalized and ServiceNow's dispatch module was in development, built to spec. I came in excited — I thought I was going to move needles and make a substantial impact. The reality was more complicated.\n\nMy role wasn't to shape the solution. I was brought in to pressure-test it before it reached the people who would have to use it every day, and to surface the risks before they became adoption problems.",
     process: "I ran moderated, remote usability tests with 14 dispatchers across multiple sessions — an ongoing study as the project continues to develop. I focused on comprehension and task execution: Could dispatchers read the time on the new Gantt chart accurately with overlapping timezones? Could they assign a technician to a job, configure their view, and parse the information on task cards the way their region's demands required?\n\nSomething I didn't expect: dispatchers were genuinely happy to be involved. They felt heard. Showing them the new tool, asking for their input, treating them as people whose opinion mattered — that meant something to them. It's a reminder that the research process itself is an intervention, not just a means to findings.\n\nComprehension gaps showed up across multiple areas: in how information was displayed, in the language used across the interface, and in flows that assumed a mental model dispatchers didn't have. I compiled findings and fed them back to the project team, ServiceNow, and Atekko. Every conversation was a trade-off. Where adjustments fell within the scope of the dispatch module, there was room to push — and ServiceNow incorporated some of those changes directly. Anything requiring broader platform modifications ran into launch timelines and cost. Those long negotiations mostly ended in the same place: managed in training instead.\n\nAlongside the testing, I designed a feature that didn't exist in ServiceNow's solution: a job details editor that lets dispatchers update ticket information directly. If a customer calls back to change their appointment time, correct an address, or add context for the technician, a dispatcher can make that update in the ticket and have it flow through to the technician's view in real time. The concept was designed, tested, and is now in development.",
-    impact: "14 dispatchers tested. A new feature designed, tested, and in development. A clear risk register handed to the business before launch.\n\nA significant portion of usability findings that didn't make it into the product are being managed through training instead. Training is a mitigation, not a fix. Dispatchers are being asked to learn a fundamentally different tool while doing time-sensitive, operationally critical work. The Gantt chart is the heart of a dispatcher's day — comprehension risks there will need to be addressed deliberately in onboarding. Language and mental model mismatches are real, and the dispatchers I tested with were engaged and candid. That goodwill needs to be met with strong support at go-live.\n\nIn another circumstance, I would have pushed to get involved earlier — before the architecture was locked. The findings we surfaced were real; most of them would have been more actionable six months prior. In a project where the big decisions were already made, what I count as my personal win: 14 dispatchers tested, a new feature in development, and a team that goes into launch with eyes open.",
+    impact: "A pre-launch risk register handed to the business. A new job details editor, designed and tested, now in development. Fixes within the dispatch module's scope were adopted by ServiceNow directly.\n\nFindings that needed broader platform changes are being handled through training. Training is a mitigation, not a fix. The Gantt chart is the heart of a dispatcher's day, so comprehension risks there need deliberate onboarding and strong support at go-live. The dispatchers I tested with were engaged and candid, and that goodwill needs to be met.\n\nWhat I'd do differently: get involved before requirements lock. Most of these findings would have been far more actionable six months earlier.",
     img: "FSM.png",
     placeholder: "ServiceNow Dispatch — usability testing + job editor concept",
     bg: "#e0ddf0"
-  },
-  {
-    id: "access-environment",
-    company: "Ministry of Environment, Ontario",
-    year: "2022",
-    tags: ["UX Research", "Accessibility", "Government"],
-    title: "Making Environmental Data Accessible to Everyone",
-    summary: "A public-facing mapping tool that environmental specialists relied on daily was failing general users — and was not AODA-compliant. I ran the research and built the strategy to fix both.",
-    problem: "Access Environment is a public-facing mapping tool that lets anyone in Ontario view environmental permits and approvals across the province. In theory, it serves two very different users: environmental specialists who know exactly what they're looking for, and members of the public who do not.\n\nIn practice, it was working for neither. Multiple competing search bars created confusion. The Layer panel — a filter system — was not recognized as a filter at all. Search results appeared at the bottom of the screen while users were searching at the top. And the platform was not AODA-compliant.",
-    role: "UX Analyst at the Ministry of Environment, Conservation, and Parks. I led the research strategy: study design, recruitment, moderation, synthesis, and stakeholder facilitation. I also presented findings directly to the PM and senior executives, and facilitated the prioritization session that shaped the year's design roadmap.",
-    process: "I ran 15 usability tests and 15 semi-structured interviews across 4 iterative rounds, covering both specialist and general public user types.\n\nThree findings shaped everything: First, users did not understand the Layer panel was a filter — they thought it was decorative or navigational. Second, the dual search bars caused paralysis; users did not know which one to use. Third, results appearing at the bottom of the screen while interaction happened at the top broke the spatial logic users expected.\n\nI synthesized findings into concrete recommendations: a single unified search bar, a login layer for internal stakeholders, and repositioning results closer to the action that triggered them.\n\nThen came the harder part — making it actionable. I collaborated with technology partners to assess feasibility, built a prioritization grid mapping impact against effort and budget, and facilitated the discussion with the PM and executives. The outcome was a collective agreement to focus on high-impact, low-effort initiatives first.",
-    impact: "The prioritization framework was adopted as the decision-making tool for the year's roadmap. The primary recommendation — a unified navigation and search redesign — was greenlit for development.\n\nThis project taught me that in government contexts, research credibility is not enough on its own. Trust is the real currency. I built it by involving stakeholders in the process early and giving regular progress updates — not just a final report.",
-    img: "Access Environment.png",
-    placeholder: "Access Environment — mapping interface",
-    bg: "#e0e8d4"
-  },
-  {
-    id: "mygp-research-practice",
-    company: "Grameenphone",
-    year: "2020",
-    tags: ["UX Research", "Research Ops", "Mobile"],
-    title: "Building a UX Research Practice from Zero",
-    summary: "MyGP had 16 million monthly active users and shipped features every two weeks — with no UX research process at all. I built one from scratch and got a delivery-obsessed organization to care about it.",
-    problem: "MyGP was the fastest-growing app in Bangladesh — 16M+ monthly active users, 98% of Grameenphone's services integrated, biweekly feature releases. And zero structured research process. Features were shipping based on assumptions. Nobody was checking whether updates actually worked for users.\n\nThe risk was not just bad UX — it was unchecked growth that could erode trust at scale. And the organizational challenge was just as real: Grameenphone was a fast-paced, delivery-first culture that had little understanding of what research was worth.",
-    role: "I founded and led the UX Research practice for MyGP. That meant building everything: the participant pool, the evaluation frameworks, the testing protocols, and the cadence for feeding insights back into product decisions. I also had to sell the practice internally — securing cross-functional buy-in by making the ROI case directly to stakeholders.",
-    process: "I started with a heuristic evaluation to baseline the existing experience — uncovering issues with communication clarity, system status visibility, search result optimization, and UX copy. This gave us a shared starting point and immediate credibility with the product team.\n\nThen I built the infrastructure. I recruited a 200-person research pool through the customer care channel, targeting two distinct behavioral segments: self-sufficient users who adapt easily to digital products, and dependent users who prefer in-store service. Having this pool meant we could run usability tests with 5-7 participants on short notice — critical for a team shipping every two weeks.\n\nI created protocols for both in-person and remote testing, designed to work across the full technology spectrum — from high digital literacy users to those with real connectivity and device limitations in rural Bangladesh.\n\nFinally, I established a bi-weekly review meeting with product owners — bringing Firebase and Google Analytics data together with qualitative findings to assess pre and post-launch performance within 30 days of every rollout.",
-    impact: "A 16M+ MAU product now had a research process embedded at every stage of the lifecycle. Feature decisions were no longer flying blind.\n\nThe bigger impact was cultural. Grameenphone had never prioritized research. I changed that — by educating colleagues across departments, demonstrating impact with real examples, and pitching a research ROI that made the cost easy to justify.",
-    img: "MyGP.png",
-    placeholder: "MyGP — usability testing protocol + app screens",
-    bg: "#e8e0d4"
-  },
-  {
-    id: "gp-experience-centre",
-    company: "Grameenphone",
-    year: "2021",
-    tags: ["Service Design", "Physical Retail", "Research"],
-    title: "Redesigning the Grameenphone Experience Centre",
-    summary: "GP retail stores had 12-minute average wait times, confused customers, and chaotic layouts. The budget was already approved for a physical redesign. Research revealed that was not going to be enough.",
-    problem: "Grameenphone's retail Experience Centres were failing on every dimension that mattered. Average wait times were 12 minutes. Customers could not figure out the token system without agent help. Automated voice queue announcements were inaudible over store noise. The waiting area was disengaging. And high-value walk-in customers — the ones most worth keeping — were the ones most likely to leave.\n\nThe company had already secured budget for a physical redesign. My role was to make sure that money was spent on the right things.",
-    role: "Service Designer. I led contextual inquiry and service mapping across the retail stores, ran ideation sessions with the team, and shaped the design strategy — including the critical decision to address the underlying queuing and retail systems, not just the physical environment.",
-    process: "My team and I spent a week observing customer interactions across three critical zones: the token area, the waiting area, and the service area. We watched, we mapped, we documented every friction point from the customer's point of view.\n\nWhat we found: the physical layout was a symptom, not the disease. The real problems were systemic — a queuing system customers could not navigate independently, service processes that required agents to switch between multiple legacy systems mid-transaction, and no mechanism to keep waiting customers informed or engaged.\n\nWe ran ideation sessions and challenged the original brief. Yes, we redesigned the physical space — interactive displays, self-service kiosks, open desk layouts. But we also pushed for a system-level fix: a new tablet-based retail management app that consolidated all services into one flow, built on the same backend as Cockpit Retail so we were not starting from zero.\n\nThe target: cut average wait time from 12 minutes to 6.",
-    impact: "Service times were cut by 50% — hitting the 6-minute target. 200 new retail stores were rolled out under the revamped model. 65+ legacy systems were decommissioned.\n\nThe redesign proved that physical and digital experience cannot be designed in isolation. The space looked better, but it worked better because the system underneath it was fixed too.",
-    img: "GPC.png",
-    placeholder: "GP Experience Centre — service map + kiosk screens",
-    bg: "#ede0d4"
   }
 ];
-
-const TESTIMONIALS = [
-{
-  text: "Nadia has this rare ability to hold the complexity of a problem — user, system, and business — all at once, without losing the thread of what actually matters to people.",
-  name: "Placeholder Colleague",
-  title: "Senior PM, Bell"
-},
-{
-  text: "She doesn't just deliver research — she creates conviction. After her presentations, the team actually wanted to act on the findings. That's not common.",
-  name: "Placeholder Colleague",
-  title: "Design Lead"
-},
-{
-  text: "What I appreciate most is that Nadia never lets process get in the way of the right answer. She's rigorous and curious, but always in service of building the right thing.",
-  name: "Placeholder Colleague",
-  title: "Director of Product"
-}];
-
 
 const FUN_FACTS = [
 { icon: "💃", label: "Dancer" },
@@ -1017,7 +997,7 @@ function Nav({ view, go }) {
       <div className="nav-right">
         <button className={"nav-link" + (view === 'home' ? ' on' : '')} onClick={() => go('home')}>Work</button>
         <button className={"nav-link" + (view === 'about' ? ' on' : '')} onClick={() => go('about')}>About</button>
-        <a className="nav-btn" href="mailto:hello@nadiajahanc.com">Say hello</a>
+        <a className="nav-btn" href="mailto:nadiajahanc@gmail.com">Say hello</a>
       </div>
     </nav>);
 
@@ -1031,7 +1011,7 @@ function Home({ goStudy }) {
       <section className="hero">
         <div className="hero-tag fu d1">
           <span className="hero-dot"></span>
-          Toronto ·  UX Researcher &amp; Designer · Human-centered 
+          Toronto · Service Designer &amp; UX Researcher · Design Strategy
         </div>
         <h1 className="hero-h1 fu d2" style={{ fontSize: "30px" }}>
           Hey! I'm Nadia.
@@ -1041,11 +1021,11 @@ function Home({ goStudy }) {
       {/* Personal section */}
       <div className="personal fu d3">
         <p className="personal-intro" style={{ fontWeight: "500" }}>
-          I'm a Senior UX Researcher working at the intersection of People, Tech and Business. I've spent 8 years getting curious about why people do what they do, and working with teams to figure out how to design the best experiences. I'm a researcher who tinkers, which means that my insights don't live in decks — I lean on design and AI to help teams envision what the north star experience could look like when grounded in research.
+          I'm a service designer and UX researcher working at the intersection of people, operations and business. For 8 years I've been figuring out how services actually work — from frontline workflows to whole operating models — and running the workshops that get leaders to commit to a better one. My insights don't live in decks: I lean on design and AI prototypes to help teams see what the north star could look like, grounded in research.
         </p>
         <div className="personal-also" style={{marginTop:28}}>My trade</div>
         <div className="facts-row" style={{marginBottom:24}}>
-          {[["🔬","Researcher"],["✏️","Designer"],["🧩","Systems thinker"],["💻","Vibe-coder"]].map(([icon,label]) =>
+          {[["🧭","Service designer"],["🔬","Researcher"],["🎤","Facilitator"],["🧩","Systems thinker"]].map(([icon,label]) =>
           <span key={label} className="fact-pill trade-pill"><span className="fact-icon">{icon}</span>{label}</span>)}
         </div>
       </div>
@@ -1079,25 +1059,6 @@ function Home({ goStudy }) {
             </div>
           </article>
         )}
-      </div>
-
-      {/* Testimonials */}
-      <div className="testi-wrap">
-        <div className="testi-inner">
-          <h2 className="testi-head">Wonder what it's like<br /><em>to work with me?</em></h2>
-          <div className="testi-grid">
-            {TESTIMONIALS.map((t, i) =>
-            <div key={i} className="testi-card">
-                <p className="testi-quote">"{t.text}"</p>
-                <div className="testi-person">
-                  <div className="testi-name">{t.name}</div>
-                  <div className="testi-role">{t.title}</div>
-                </div>
-              </div>
-            )}
-          </div>
-          <p className="testi-note">* Testimonials are placeholders — add real ones from LinkedIn recommendations or colleagues.</p>
-        </div>
       </div>
 
       <Footer />
@@ -1223,10 +1184,10 @@ function About() {
         <div>
           <div className="about-kicker fu d1">About me</div>
           <h1 className="about-h fu d2">The messy middle<br /><em>is where I live.</em></h1>
-          <p className="about-p fu d2">I'm a <strong>UX researcher who leans on design — and increasingly, code — to make insights land.</strong> I vibe-code a lot. Not because it's trendy, but because it's the fastest way to turn a research finding into something people can actually feel and respond to.</p>
+          <p className="about-p fu d2">I'm a <strong>service designer and researcher who leans on design — and increasingly, code — to make insights land.</strong> I prototype with AI a lot. Not because it's trendy, but because it's the fastest way to turn a research finding into something people can actually feel and respond to.</p>
           <p className="about-p fu d3">What most teams treat as noise — competing stakeholder goals, edge cases, conflicting mental models — I treat as the most important inputs in the room. I untangle them, hold up the vision, and help everyone build toward the same thing.</p>
           <p className="about-p fu d3"><strong>Anyone can "design" with AI.</strong> I know how to design the right thing, with detailed consideration of interactions at the most minuscule level — leveraging AI to go further, faster, without losing the human thread.</p>
-          <p className="about-p fu d4">Currently at <strong>Bell</strong>, working across consumer and internal product experiences.</p>
+          <p className="about-p fu d4">Currently at <strong>Bell</strong>, on the strategy and design thinking team for field services and network operations.</p>
         </div>
         <div className="about-facts fu d3">
           <div>
@@ -1239,9 +1200,9 @@ function About() {
               </span>)}
             </div>
           </div>
-          <div><div className="af-label">Currently</div><div className="af-val">Bell Canada — UX Researcher & Designer</div></div>
+          <div><div className="af-label">Currently</div><div className="af-val">Bell Canada — UX Strategy & Design</div></div>
           <div><div className="af-label">Based in</div><div className="af-val">Toronto, Ontario</div></div>
-          <div><div className="af-label">Specialties</div><div className="af-val">UX Research · Experience Strategy · Vibe-coding · Service Design · Systems Thinking</div></div>
+          <div><div className="af-label">Specialties</div><div className="af-val">Service Design · Experience Strategy · Workshop Facilitation · UX Research · Systems Thinking · AI Prototyping</div></div>
           <div><div className="af-label">Tools</div><div className="af-val">Figma · Maze · Miro · Dovetail · VS Code · Claude</div></div>
         </div>
       </div>
@@ -1260,9 +1221,9 @@ function Footer() {
           <div className="footer-sub">Nadia Jahan Chowdhury · Toronto</div>
         </div>
         <div className="footer-links">
-          <a className="footer-link" href="mailto:hello@nadiajahanc.com">Email</a>
+          <a className="footer-link" href="mailto:nadiajahanc@gmail.com">Email</a>
           <a className="footer-link" href="https://linkedin.com/in/nadiajahanc" target="_blank">LinkedIn</a>
-          <a className="footer-link" href="#">Resume</a>
+          <a className="footer-link" href="Nadia_Chowdhury_Resume.pdf" target="_blank">Resume</a>
         </div>
       </div>
       <div className="footer-copy">© 2026 Nadia Jahan Chowdhury</div>
